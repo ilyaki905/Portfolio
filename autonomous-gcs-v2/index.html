@@ -42,12 +42,39 @@
             color: var(--text);
             font-size: 0.95rem;
         }
-        .project-main-img {
+        /* GCS V2: show the complete photograph, without cropping. */
+        .gcs-hero, .gcs-gallery {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 20px;
+            align-items: start;
+        }
+        .gcs-hero { margin-bottom: 3rem; }
+        .gcs-photo {
+            display: block;
             width: 100%;
-            max-height: 850px;
-            object-fit: cover;
+            height: auto;
+            max-width: 100%;
+            box-sizing: border-box;
             border: 1px solid var(--border-color);
-            margin-bottom: 3rem;
+            object-fit: contain;
+        }
+        .gcs-hero .gcs-photo { max-height: 72vh; width: auto; margin: 0 auto; }
+        .gcs-gallery .gcs-photo { max-height: 680px; width: auto; margin: 0 auto; }
+        .gcs-software { margin-top: 3rem; }
+        .gcs-software a { display: block; }
+        .gcs-software .gcs-photo { max-width: 1000px; margin: 0 auto; }
+        .gcs-software p { color: var(--dim); font-size: .85rem; text-align: center; }
+        .gcs-page .project-description { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); }
+        .gcs-page .tech-spec-list li { gap: 10px; overflow-wrap: anywhere; }
+        .gcs-page .spec-value { text-align: right; }
+        @media (max-width: 768px) {
+            .gcs-page section { padding-left: 1rem; padding-right: 1rem; }
+            .gcs-page .case-header h1 { font-size: clamp(1.6rem, 6vw, 2.2rem) !important; overflow-wrap: anywhere; }
+            .gcs-hero, .gcs-gallery { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+            .gcs-hero .gcs-photo, .gcs-gallery .gcs-photo { width: 100%; max-height: none; }
+            .gcs-page nav .links { flex-wrap: wrap; }
+            .gcs-page .project-description { grid-template-columns: minmax(0, 1fr); }
         }
         .project-description {
             display: grid;
@@ -71,7 +98,7 @@
         }
     </style>
 </head>
-<body>
+<body class="gcs-page">
     <div class="scanline"></div>
     
     <nav>
@@ -106,8 +133,12 @@
             </div>
         </div>
 
-        <img src="/images/gcs_v2_3.jpg" alt="Autonomous GCS V2 Main Display" class="project-main-img">
-
+        <div class="gcs-hero">
+            <img src="/images/gcs_v2_3.jpg" alt="Autonomous GCS V2 Main Display" class="gcs-photo" fetchpriority="high" decoding="async">
+            <img src="/images/gcs_v2_1.jpg" alt="Autonomous GCS V2" class="gcs-photo" decoding="async">
+        </div>
+        
+    
         <div class="project-description">
             <div class="text-content">
                 <h2>[PROJECT_OVERVIEW]</h2>
@@ -178,9 +209,19 @@
         </div>
 
         <h2>[Appearance]</h2>
-        <div class="image-pair" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px;">
-            <img src="/images/gcs_v2_2.jpg" alt="Field Test 1" class="project-img" style="filter: none; height: 500px;">
-            <img src="/images/gcs_v2_4.jpg" alt="Field Test 2" class="project-img" style="filter: none; height: 500px;">
+        <div class="gcs-gallery">
+            <img src="/images/gcs_v2_2.jpg" alt="Field Test 1" class="gcs-photo" loading="lazy" decoding="async">
+            <img src="/images/gcs_v2_4.jpg" alt="Field Test 2" class="gcs-photo" loading="lazy" decoding="async">
+            <img src="/images/gcs_v2_studio_angle.webp" srcset="/images/gcs_v2_studio_angle_mobile.webp 750w, /images/gcs_v2_studio_angle.webp 1350w" sizes="(max-width: 768px) 95vw, 580px" width="1350" height="1800" alt="GCS V2 studio photograph, three-quarter view" class="gcs-photo" loading="lazy" decoding="async">
+            <img src="/images/gcs_v2_studio_side.webp" srcset="/images/gcs_v2_studio_side_mobile.webp 760w, /images/gcs_v2_studio_side.webp 1388w" sizes="(max-width: 768px) 95vw, 580px" width="1388" height="1800" alt="GCS V2 studio photograph, side view" class="gcs-photo" loading="lazy" decoding="async">
+        </div>
+
+        <div class="gcs-software">
+            <h2>[SOFTWARE_INTERFACE]</h2>
+            <a href="/images/gcs_v2_software.webp" target="_blank" rel="noopener" aria-label="Open software screenshot at full size">
+                <img src="/images/gcs_v2_software.webp" srcset="/images/gcs_v2_software_mobile.webp 760w, /images/gcs_v2_software.webp 1800w" sizes="(max-width: 768px) 95vw, 1000px" width="1800" height="1138" alt="Ground control software interface with telemetry and map" class="gcs-photo" loading="lazy" decoding="async">
+            </a>
+            <p>Select the image to view it at full size.</p>
         </div>
     </section>
 

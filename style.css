@@ -359,3 +359,13 @@ footer {
 .card-link:hover h3 {
     color: var(--accent);
 }
+
+
+.project-main-img {
+    width: 100%;
+    max-width: 1000px;
+    height: auto;
+    display: block;
+    margin: 0 auto 3rem auto;
+    border: 1px solid var(--border-color);
+}
