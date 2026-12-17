@@ -1,192 +1,254 @@
 <!DOCTYPE html>
-<html lang="en" style="scroll-behavior: smooth;">
+<html lang="ru" style="scroll-behavior: smooth;">
 <head>
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-SR9H1T2DDG"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-
+      function gtag(){dataLayer.push(arguments);}\r\n      gtag('js', new Date());
       gtag('config', 'G-SR9H1T2DDG');
     </script>
     <meta charset="UTF-8">
-    <link rel="icon" type="image/png" href="/favicon.png">
-    <link rel="apple-touch-icon" href="/favicon.png">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Systems Architect | Portfolio</title>
+    <title>Автономные Mesh-системы связи и геомониторинга | itech905</title>
     <link rel="stylesheet" href="style.css">
     <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;500&display=swap" rel="stylesheet">
 </head>
 <body>
     <div class="scanline"></div>
+    
     <nav>
-        <div class="logo">//SYSTEMS_ARCHITECT</div>
+        <div class="logo">//MESH_INFRASTRUCTURE</div>
         <div class="links">
-            <a href="#projects">PROJECTS</a>
-            <a href="#store">STORE</a>
-            <a href="#skills">SKILLS</a>
-            <a href="/mesh/" style="border-color: var(--accent); color: var(--accent);">MESH_NETWORKS</a>
+            <a href="/">MAIN_PORTFOLIO</a>
+            <a href="#solutions">Применение</a>
+            <a href="#device">Устройства</a>
+            <a href="#instructions">Инструкции</a>
+            <a href="#order">Контакты</a>
         </div>
     </nav>
 
     <header>
-        <h1 id="decrypt-title">I K</h1>
-        <p class="subtitle">Electronics | Programming | UAV | R&D Management | Wireless Comms</p>
+        <h1 id="decrypt-title">MESH NETWORKS</h1>
+        <p class="subtitle">Развертывание децентрализованных сетей связи</p>
     </header>
 
-    <section id="projects">
-        <h2>[PROJECT_LOGS]</h2>
+    <section id="solutions">
+        <h2>СФЕРЫ ПРИМЕНЕНИЯ</h2>
         <div class="grid">
+            <div class="card">
+                <div class="case-header">
+                    <h3>Активный отдых и Экспедиции</h3>
+                    <span class="tag">Outdoor Sports & Tourism</span>
+                </div>
+                <p>Идеальное решение для:</p>
+                <ul>
+                    <li><span>&gt;</span>Туристических групп</li> 
+                    <li><span>&gt;</span>Поисково-спасательных отрядов</li>
+                    <li><span>&gt;</span>Организаторов спортивных мероприятий и коммерческих гидов</li>
+                </ul>    
+                <p>Носимые Mesh-терминалы интегрируются со смартфонами по Bluetooth, позволяя участникам видеть геопозицию друг друга на офлайн-картах в приложении и обмениваться сообщениями без интернета.</p>
+                
+                    <img src="/images/mesh_4.jpg" alt="Схема работы" class="project-img">
+            </div>
 
-            <a href="autonomous-gcs-v2/index.html" class="card-link">
-                <div class="card">
-                    <div class="case-header">
-                        <h3>Autonomous Ground Control Station v2</h3>
-                        <span class="tag">SYSTEMS / UAV </span>
-                    </div>
-                    <p>Ground Control Station for Various Types of Unmanned Systems.</p>
-                    <div class="image-pair">
-                        <img src="/images/gcs_v2_1.jpg" alt="1" class="project-img">
-                        <img src="/images/gcs_v2_2.jpg" alt="2" class="project-img"> 
-                    </div>
+            <div class="card">
+                <div class="case-header">
+                    <h3>Индустриальные объекты и Мониторинг</h3>
+                    <span class="tag">Infrastructure</span>
                 </div>
-            </a>
-
-                <a href="cargo-uav-100kg/index.html" class="card-link">
-                <div class="card">
-                    <div class="case-header">
-                        <h3>Unmanned aerial vehicle with a takeoff weight of 100 kg</h3>
-                        <span class="tag">Heavy Lift / UAV </span>
-                    </div>
-                    <p>Platforms for transporting heavy loads with an integrated stabilization system.</p>
-                    <div class="image-pair">
-                        <img src="/images/cargo_uav_1.jpg" alt="1" class="project-img">
-                        <img src="/images/cargo_uav_2.jpg" alt="2" class="project-img">
-                    </div>
-                </div>
-             </a>
-             
-                <a href="autonomous-gcs-v1/index.html" class="card-link" >
-                <div class="card">
-                    <div class="case-header">
-                        <h3>Autonomous Ground Control Station v1</h3>
-                        <span class="tag">Systems / UAV</span>
-                    </div>
-                    <p>Ground Control Station with automated deployment and secure communication channels.</p>
-                    <div class="image-pair">
-                        <img src="/images/gcs_1.jpg" alt="1" class="project-img">
-                        <img src="/images/gcs_2.jpg" alt="2" class="project-img">
-                    </div>
-                </div>
-             </a>
-
-                <a href="analytics-for-target-shooting/index.html" class="card-link">
-                <div class="card">
-                    <div class="case-header">
-                        <h3>Analytics and Monitoring for Shooting Targets</h3>
-                        <span class="tag">AI / Surveillance</span>
-                    </div>
-                    <p>Real-time video stream analysis system for target identification and ballistic analytics.</p>
-                    <div class="image-pair">
-                        <img src="/images/analytics_1.jpg" alt="1" class="project-img">
-                        <img src="/images/analytics_2.jpg" alt="2" class="project-img"> 
-                    </div>
-                </div>
-             </a>
-
-                <a href="rocket-shaped-vtol-uav/index.html" class="card-link">
-                <div class="card">
-                    <div class="case-header">
-                        <h3>Rocket-Shaped </h3>
-                        <span class="tag">VTOL /  UAV</span>
-                    </div>
-                    <p>Experimental UAV with vertical takeoff and transition to horizontal flight.</p>
-                    <div class="image-pair">
-                        <img src="/images/rocket_1.jpg" alt="1" class="project-img">
-                        <img src="/images/rocket_2.jpg" alt="2" class="project-img">
-                    </div>
-                </div>
-             </a>
-
-                <a href="sim-card-control-module/index.html" class="card-link">
-                <div class="card">
-                    <div class="case-header">
-                        <h3>SIM Card Control Module</h3>
-                        <span class="tag">DEVOPS  / NETWORK</span>
-                    </div>
-                    <p>A miniature 4G cellular control module to provide a backup UAV communications channel.</p>
-                    <div class="image-pair">
-                        <img src="/images/sim_mod_1.jpg" alt="1" class="project-img">
-                        <img src="/images/sim_mod_2.jpg" alt="2" class="project-img">
-                    </div>
-                </div>
-             </a>
-
-                <a href="network-attached-storage/index.html" class="card-link">
-                <div class="card">
-                    <div class="case-header">
-                        <h3>Network Attached Storage</h3>
-                        <span class="tag">SECURITY / NETWORK</span>
-                    </div>
-                    <p>Secure NAS storage with access rights and ecosystem control.</p>
-                    <div class="image-pair">
-                        <img src="/images/Nas2.jpg" alt="1" class="project-img">
-                        <img src="/images/Nas1.jpg" alt="2" class="project-img">
-                    </div>
-                </div>
-             </a>
+                <p>Идеальное решение для:</p>
+                <ul>
+                    <li><span>&gt;</span>Подземных объектов и туннелей</li> 
+                    <li><span>&gt;</span>Территории карьеров</li> 
+                    <li><span>&gt;</span>Сельского хозяйства</li>  
+                </ul>    
+                <p>Контроль персонала и техники на масштабных строительных площадках, карьерах, лесозаготовках и удаленных производствах. Развертывание стационарных репитеров позволяет покрыть стабильной связью огромные площади со сложным рельефом.</p>
+                
+                    <img src="/images/mesh_3.jpg" alt="схема работы" class="project-img">
+            </div>
         </div>
     </section>
 
-    <section id="store">
-        <h2>[HARDWARE & SOFTWARE SUPPLY]</h2>
-        <!--<div class="grid">
-            <div class="card product-card">
-                <div>
-                    <div class="case-header">
-                        <h3>LTE-based Telemetry & Video Transmission Module</h3>
-                        <span class="tag">Hardware</span>
-                    </div>
-                    <p>A ready-to-use 4G telemetry & video module for ArduPilot & PX4. A server is included. Works worldwide.</p>
-                    <div class="image-pair">
-                        <img src="/images/sim_mod_3.jpg" alt="1" class="project-img">
-                        <img src="/images/sim_mod_4.jpg" alt="2" class="project-img">
-                    </div>
+<section id="device">
+    <h2>Устройства</h2>
+    <div class="grid">
+       <!-- <div class="card product-card">
+            <div class="case-header">
+                <h3>Heltec V4</h3>
+                <span class="tag">Meshtastic</span>
+            </div>
+            
+            <p>Новое поколение Mesh-терминалов с улучшенной энергоэффективностью и увеличенной дальностью связи. Идеально для экстремальных условий.</p>
+            
+            <img src="/images/mesh_6.jpg" alt="ТТХ" class="project-img">
+            
+            <div class="product-footer" style="margin-top: 20px; padding-top: 15px; border-top: 1px dashed var(--border-color); display: flex; justify-content: space-between; align-items: center;">
+                <span class="price" style="font-family: 'JetBrains Mono', monospace; color: var(--accent); font-weight: bold; font-size: 1.2rem;"></span>
+                
+                <a href="https://www.avito.ru/moskva/sport_i_otdyh/meshtastic_heltec_v4_-_svyaz_bez_interneta_8211105476" target="_blank" class="buy-btn" style="text-decoration: none; display: inline-flex; align-items: center; justify-content: center; text-align: center;">
+                    КУПИТЬ НА АВИТО
+                </a>
+            </div>
+        </div> -->
+    </div>
+</section>
+
+    <section id="instructions">
+        <h2>[Инструкции]</h2>
+        <div class="grid">
+
+            <!-- ПРИЛОЖЕНИЕ MESHTASTIC -->
+            <div class="card app-card">
+                <div class="case-header">
+                    <h3>Meshtastic</h3>
+                    <span class="tag">APPLICATION</span>
                 </div>
-                <div class="product-footer">
-                    <span class="price">$481.00</span>
-                    <a href="mailto:7359828@gmail.com?subject=Order: LTE-based Telemetry & Video Transmission Module" class="buy-btn">ORDER_VIA_EMAIL</a>
+
+                <p>
+                    Официальное приложение для подключения к Meshtastic-устройствам,
+                    обмена сообщениями, просмотра участников сети и геопозиции.
+                </p>
+
+                <div class="app-links">
+                    <a href="https://play.google.com/store/apps/details?id=com.geeksville.mesh"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="buy-btn">
+                        ANDROID
+                    </a>
+
+                    <a href="https://apps.apple.com/app/meshtastic/id1586432531"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="buy-btn">
+                        iOS / APP STORE
+                    </a>
+
+                    <a href="https://client.meshtastic.org/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="buy-btn secondary-btn">
+                        WEB
+                    </a>
                 </div>
             </div>
 
-            <!-- next position for store -->
-        </div> 
+
+            <!-- ПРИЛОЖЕНИЕ MESHCORE -->
+            <div class="card app-card">
+                <div class="case-header">
+                    <h3>MeshCore</h3>
+                    <span class="tag">APPLICATION</span>
+                </div>
+
+                <p>
+                    Приложение для устройств с прошивкой MeshCore.
+                    Подключение к терминалу, обмен сообщениями,
+                    работа с контактами и Mesh-сетью.
+                </p>
+
+                <div class="app-links">
+                    <a href="https://play.google.com/store/apps/details?id=com.liamcottle.meshcore.android"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="buy-btn">
+                        ANDROID
+                    </a>
+
+                    <a href="https://apps.apple.com/app/meshcore/id6742354151"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="buy-btn">
+                        iOS / APP STORE
+                    </a>
+
+                    <a href="https://app.meshcore.nz/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="buy-btn secondary-btn">
+                        WEB
+                    </a>
+                </div>
+            </div>
+
+
+            <!-- RETICULUM / SIDEBAND -->
+            <div class="card app-card">
+                <div class="case-header">
+                    <h3>Reticulum / Sideband</h3>
+                    <span class="tag">RNS / LXMF</span>
+                </div>
+
+                <p>
+                    Sideband — клиент для децентрализованных сетей Reticulum / LXMF.
+                    Доступен для Android, Windows, macOS и Linux.
+                </p>
+
+                <div class="app-links">
+                    <a href="https://github.com/markqvist/Sideband/releases/latest"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="buy-btn">
+                        СКАЧАТЬ SIDEBAND
+                    </a>
+
+                    <a href="https://reticulum.network/start.html"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="buy-btn secondary-btn">
+                        RETICULUM
+                    </a>
+                </div>
+            </div>
+            
+            <div class="card video-card">
+                <div class="case-header">
+                    <h3>Настройка Meshtastic</h3>
+                    <span class="tag">VIDEO / INSTRUCTION</span>
+                </div>
+                <p>Подробное видео подключение двух устройств и создание приватного канала связи.</p>
+                
+                <div class="video-container">
+                    <video controls preload="none">
+                        <source src="/images/Initial meshtastic setup.mp4" type="video/mp4">
+                        Your browser does not support the video tag. 
+                        <a href="/images/Initial meshtastic setup.mp4">Download video instead</a>.
+                    </video>
+                </div>
+            </div>
+
+        </div>
     </section>
 
-    <section id="skills">
-        <div class="skills-services-grid">
-            <div class="skills-column">
-                <h2>[CORE_COMPETENCIES]</h2>
-                <ul>
-                    <li><span>&gt;</span> Unmanned Systems Architect & R&D Lead</li>
-                    <li><span>&gt;</span> Systems Architecture (Heavy-Lift & VTOL)</li>
-                    <li><span>&gt;</span> RF & Wireless Engineering (LoRa, ELRS)</li>
-                    <li><span>&gt;</span> Team Leadership & Resource Management</li>
-                    <li><span>&gt;</span> Production Frameworks & Quality Control</li>
-                    <li><span>&gt;</span> Autopilot & Onboard Systems Integration</li>
-                </ul>
-            </div>
+    <section id="order">
+        <h2>ОБСУДИТЬ ЗАДАЧУ</h2>
+        <div class="grid">
+            <div class="card product-card" style="min-height: auto;">
+                <div>
+                    <div class="case-header">
+                        <h3>Разработка комплексных систем связи и устройств</h3>
+                        <span class="tag">Engineering Services</span>
+                    </div>
+                    <p>Я обеспечиваю полный цикл внедрения автономных сетей под ваши цели: от сборки индивидуальных носимых нод (в ультратонких чехлах с MagSafe или ударопрочных корпусах) до компьютерного 3D-моделирования радиопокрытия местности, выездного аудита локаций, настройки репитеров и адаптации ПО.</p>
+                </div>
+                
+                <form action="https://form.taxi/s/kx7fxthd" method="POST" class="b2b-form">
+                    <input type="text" name="_gotcha" style="display:none">
 
-            <div class="services-column">
-                <h2>[SOLUTIONS_&_SERVICES]</h2>
-                <ul>
-                    <li><span>&gt;</span> Full-Cycle Unmanned Systems Development</li>
-                    <li><span>&gt;</span> R&D Management & Product Strategy</li>
-                    <li><span>&gt;</span> UAV Production Setup & Optimization</li>
-                    <li><span>&gt;</span> RF Systems & Secure Comms Architecture</li>
-                    <li><span>&gt;</span> Technical Team Assembly & Leadership</li>
-                    <li><span>&gt;</span> Autonomous Navigation & Autopilot Tuning</li>
-                </ul>
+                    <div class="form-group">
+                        <input type="text" name="Имя / Компания" placeholder="ВАШЕ ИМЯ / НАЗВАНИЕ КОМПАНИИ" required class="form-input">
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="Email для связи" placeholder="КОНТАКТНЫЙ EMAIL ДЛЯ СВЯЗИ" required class="form-input">
+                    </div>
+                    <div class="form-group">
+                        <textarea name="Описание задачи (ТЗ)" placeholder="ОПИШИТЕ ВАШУ ЗАДАЧУ..." rows="4" required class="form-input"></textarea>
+                    </div>
+                    <div class="product-footer" style="margin-top: 15px; padding-top: 15px;">
+                        <span class="price">Ответ в течение 24ч</span>
+                        <button type="submit" class="buy-btn" style="cursor: pointer;">ОТПРАВИТЬ ЗАЯВКУ</button>
+                    </div>
+                </form>
             </div>
         </div>
     </section>
@@ -201,29 +263,74 @@
         </p>
     </footer>
 
-    <script>
-        const textElement = document.getElementById('decrypt-title');
-        const finalString = textElement.innerText;
-        const characters = "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789@#$%&*()_+=";
-        let iterations = 0;
+<div id="image-modal" class="modal">
+    <span class="modal-close">&times;</span>
+    <img class="modal-content" id="modal-img" src="" alt="Увеличенное изображение">
+</div>
 
-        const interval = setInterval(() => {
-            textElement.innerText = finalString
-                .split("")
-                .map((letter, index) => {
-                    if(index < iterations) {
-                        return finalString[index];
-                    }
-                    return characters[Math.floor(Math.random() * characters.length)];
-                })
-                .join("");
+<script>
+    // --- ЭФФЕКТ ДЕШИФРОВАНИЯ ЗАГОЛОВКА ---
+    const textElement = document.getElementById('decrypt-title');
+    const finalString = textElement.innerText;
+    const characters = "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789@#$%&*()_+=";
+    let iterations = 0;
 
-            if(iterations >= finalString.length) {
-                clearInterval(interval);
+    const interval = setInterval(() => {
+        textElement.innerText = finalString
+            .split("") 
+            .map((letter, index) => {
+                if(index < iterations) {
+                    return finalString[index];
+                }
+                return characters[Math.floor(Math.random() * characters.length)];
+            })
+            .join("");
+
+        if(iterations >= finalString.length) {
+            clearInterval(interval);
+        }
+        iterations += 1 / 3; 
+    }, 30);
+
+
+    // --- ЛОГИКА МОДАЛЬНОГО ОКНА ДЛЯ КАРТИНОК ---
+    const modal = document.getElementById('image-modal');
+    const modalImg = document.getElementById('modal-img');
+    const closeBtn = document.querySelector('.modal-close');
+
+    // Открытие картинок по клику
+    document.querySelectorAll('.project-img').forEach(img => {
+        img.addEventListener('click', function() {
+            if (modal && modalImg) {
+                modal.style.display = "block";
+                modalImg.src = this.src;
             }
+        });
+    });
 
-            iterations += 1 / 3; 
-        }, 30);
-    </script>
+    // Закрытие при клике на крестик
+    if (closeBtn && modal) {
+        closeBtn.addEventListener('click', () => {
+            modal.style.display = "none";
+        });
+    }
+
+    if (modal) {
+        // Закрытие при клике на темную область вокруг картинки
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) {
+                modal.style.display = "none";
+            }
+        });
+
+        // Закрытие по кнопке Esc
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && modal.style.display === 'block') {
+                modal.style.display = "none";
+            }
+        });
+    }
+</script>
+
 </body>
 </html>
